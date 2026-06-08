@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberShield AI</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+  
+    body { 
+        background-color: #0d0d0d !important; 
+        color: #00ff41 !important; 
+        font-family: 'Courier New', Courier, monospace !important; 
+    }
+    
+    .navbar { background-color: #000 !important; border-bottom: 1px solid #00ff41; }
+    
+.card { 
+        background-color: #1a1a1a !important; /* Hitam gelap yang elegan */
+        border: 1px solid #00ff41 !important; /* Border hijau neon */
+        box-shadow: 0 0 10px rgba(0, 255, 65, 0.2) !important; 
+        color: #cccccc !important; /* Teks jadi kelabu cerah agar mudah dibaca */
+    }
+
+    .card ul, .card li, .card p {
+    color: #cccccc !important;
+}
+
+    .form-control { 
+        background-color: #000 !important; 
+        border: 1px solid #00ff41 !important; 
+        color: #00ff41 !important; 
+    }
+
+    .btn-primary { 
+        background-color: #00ff41 !important; 
+        border: 1px solid #00ff41 !important; 
+        color: #000 !important; 
+        font-weight: bold; 
+    }
+
+    /* Hacker Style - Button Customization */
+.btn-outline-secondary {
+    background-color: transparent !important;
+    border: 1px solid #00ff41 !important;
+    color: #00ff41 !important;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-secondary:hover {
+    background-color: #00ff41 !important;
+    color: #000 !important;
+    box-shadow: 0 0 10px #00ff41 !important;
+}
+
+    .nav-link { color: #00ff41 !important; }
+    
+    /* Pengekalan warna untuk status */
+    .verdict-safe         { color: #00ff41 !important; }
+    .verdict-suspicious   { color: #ffae00 !important; }
+    .verdict-phishing     { color: #ff0000 !important; }
+
+    .risk-score-text {
+    color: #cccccc !important; 
+    font-size: 1.1rem;
+}
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4 mb-4">
+    <a class="navbar-brand" href="/">
+      <i class="bi bi-shield-check me-2"></i>CyberShield AI
+    </a>
+    <div class="navbar-nav ms-auto">
+      <a class="nav-link" href="/"><i class="bi bi-search me-1"></i>Scan</a>
+      <a class="nav-link" href="/dashboard"><i class="bi bi-bar-chart me-1"></i>Dashboard</a>
+    </div>
+  </nav>
+  <div class="container pb-5">
+    {% block content %}{% endblock %}
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>
